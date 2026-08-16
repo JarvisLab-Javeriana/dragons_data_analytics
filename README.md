@@ -99,14 +99,6 @@ Responsables de garantizar que los datos producidos por el componente ETL puedan
 
 ---
 
-### Coordinación de Dominio y Validación Científica
-
-- **Pabla Lozano Ramírez**  
-  **Biodiversity Domain Lead & Research Coordinator**
-  
-  Responsable de apoyar la definición y validación de categorías temáticas, revisar la pertinencia de las variables utilizadas en la vista minable, validar los resultados generados por los procesos de analítica y NLP, y contribuir a la interpretación científica de los patrones identificados en el dataset.
-  📧 [pabla-lozano@javeriana.edu.co](mailto:pabla-lozano@javeriana.edu.co)
-
 ## Flujo General
 
 ```text
