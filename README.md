@@ -1,19 +1,21 @@
-# 🐉 DRAGONS Data ETL
+# 🐉 DRAGONS Data Analytics
 
-### Componente de Ingeniería de Datos del proyecto DRAGONS
+### Componente de Analítica de Datos, NLP e Inteligencia Artificial del proyecto DRAGONS
 
 **Proyecto:** DRAGONS – *Diffusing biodiversity Response-able Action and awareness raising through citizen empowerment, inclusive engagement and innovative Governance of Nature and Society*
 **Componente:** WP1 – Understanding societal perceptions, awareness, and engagement responses to biodiversity loss
 **Institución:** Pontificia Universidad Javeriana
-**Repositorio relacionado:** `dragons-data-analytics`
+**Repositorio relacionado:** `dragons-data-etl`
 
 ---
 
 ## Objetivo
 
-Desarrollar el componente de ingeniería de datos encargado de recolectar, transformar, validar y almacenar información proveniente de fuentes públicas o autorizadas en línea, incluyendo redes sociales, medios de comunicación y otros mecanismos de adquisición permitidos.
+Desarrollar el componente de analítica de datos encargado de recuperar la información consolidada por `dragons-data-etl`, construir el dataset analítico o **vista minable**, y aplicar análisis estadísticos, temporales, lingüísticos y de procesamiento de lenguaje natural sobre los datos disponibles.
 
-El objetivo es construir un flujo reproducible que permita consolidar texto y metadatos en una base documental MongoDB, garantizando trazabilidad, calidad y disponibilidad para su posterior explotación en el repositorio `dragons-data-analytics`.
+El propósito es identificar patrones, relaciones y características relevantes del discurso sobre biodiversidad, así como evaluar hasta qué punto el dataset construido permite responder las preguntas definidas por el proyecto.
+
+El alcance de los análisis estará condicionado por la cobertura, calidad, estructura y disponibilidad real de los datos recolectados.
 
 ---
 
@@ -26,11 +28,11 @@ Responsables de orientar de manera conjunta la estrategia técnica, analítica, 
 **Integrantes:**
 
 - **PhD Luis Gabriel Moreno Sandoval**  
-  **Technical & Data Analytics Lead**
-  JDocente Jefe de Sección, Departamento de Ingeniería de Sistemas
-  Pontificia Universidad Javeriana
-    
-  Responsable de la dirección técnica y metodológica del componente de datos, definición de arquitectura, estrategia de analítica e inteligencia artificial, seguimiento del desarrollo tecnológico y validación de los productos técnicos y analíticos.  
+  **Technical & Data Analytics Lead**  
+  Docente Jefe de Sección, Departamento de Ingeniería de Sistemas  
+  Pontificia Universidad Javeriana  
+
+  Responsable de la dirección técnica y metodológica del componente analítico, definición de la arquitectura de datos, estrategia de analítica e inteligencia artificial, orientación de los procesos de modelado y validación de los productos técnicos y analíticos.  
   📧 [morenoluis@javeriana.edu.co](mailto:morenoluis@javeriana.edu.co)
 
 - **PhD Juan David Amaya Espinel**  
@@ -38,89 +40,100 @@ Responsables de orientar de manera conjunta la estrategia técnica, analítica, 
   Docente Asociado, Departamento de Ecología y Territorio  
   Pontificia Universidad Javeriana  
 
-  Responsable del liderazgo científico y temático del componente de biodiversidad. Orienta la definición de las preguntas de investigación, los criterios conceptuales para la selección y evaluación de las fuentes, y la interpretación de los resultados desde el conocimiento experto del dominio.
-  📧 [jamayae@javeriana.edu.co](mailto:jamayae@javeriana.edu.co)  
+  Responsable del liderazgo científico y temático del componente de biodiversidad. Orienta la formulación de las preguntas de investigación, la definición de criterios conceptuales para el análisis y la interpretación de los resultados desde el conocimiento experto del dominio.  
+  📧 [jamayae@javeriana.edu.co](mailto:jamayae@javeriana.edu.co)
 
 ---
 
 ### Coordinación del Proyecto
 
-Responsable de coordinar transversalmente los componentes de ingeniería de datos y analítica, garantizando la articulación entre los equipos técnicos, el seguimiento de actividades y la integración de los resultados del proyecto.
+Responsables de coordinar transversalmente la ejecución del componente analítico, articulando las necesidades técnicas, los procesos de ciencia de datos y los criterios científicos del dominio de biodiversidad.
 
-**Integrante:**
+**Integrantes:**
 
 - **Juan Pablo Arias Buitrago**  
   **Data Scientist & Technical Project Coordinator**  
-  Responsable de la coordinación operativa del proyecto, seguimiento de actividades y entregables, articulación entre `dragons-data-etl` y `dragons-data-analytics`, validación de requerimientos, acompañamiento en la integración de los datos recolectados y apoyo en los procesos analíticos del proyecto.  
+
+  Responsable de la coordinación operativa y técnica del proyecto, seguimiento de actividades y entregables, articulación entre `dragons-data-etl` y `dragons-data-analytics`, construcción y validación de la vista minable, coordinación de los procesos analíticos e integración de los resultados generados por el equipo.  
   📧 [ariasj.u@javeriana.edu.co](mailto:ariasj.u@javeriana.edu.co)
+
+- **Pabla Lozano Ramírez**  
+  **Biodiversity Domain Lead & Research Project Coordinator**  
+
+  Responsable de la coordinación científica y temática del componente, apoyando la definición y validación de categorías de análisis, la pertinencia de las variables utilizadas en la vista minable y la revisión de los resultados generados mediante analítica de datos y NLP. Asimismo, participa en la interpretación científica de los patrones identificados y en la articulación de los resultados con los objetivos de investigación en biodiversidad.  
+  📧 [pabla-lozano@javeriana.edu.co](mailto:pabla-lozano@javeriana.edu.co)
 
 ---
 
-### Ciencia de Datos y Validación Analítica
+### Ciencia de Datos y Analítica Avanzada
 
-Responsable de orientar y ejecutar los principales procesos de análisis sobre los datos recolectados, así como de apoyar la definición de los requerimientos de información necesarios desde el componente ETL.
+Responsable de liderar la preparación, exploración y análisis del dataset consolidado, así como la implementación y evaluación de los componentes de NLP e inteligencia artificial.
 
 **Integrante:**
 
 - **Sergio Pardo Hurtado**  
   **NLP Data Scientist & Lead Data Analyst**  
-  Participa en el componente ETL desde la perspectiva analítica, apoyando la definición de campos, variables y criterios de calidad requeridos para los análisis posteriores. Es responsable principal del componente analítico, incluyendo la construcción y validación de la vista minable, análisis estadístico, procesamiento de lenguaje natural, evaluación de modelos de inteligencia artificial y generación de resultados analíticos.  
+
+  Analista principal del componente `dragons-data-analytics`. Responsable de la construcción y validación del dataset analítico, análisis exploratorio y estadístico, procesamiento de lenguaje natural, análisis temporal y comparativo, evaluación de modelos de inteligencia artificial, generación de variables derivadas y producción de resultados analíticos, tablas y visualizaciones.  
   📧 [sergio_pardo@javeriana.edu.co](mailto:sergio_pardo@javeriana.edu.co)
 
 ---
 
-### Equipo de Ingeniería de Datos y Plataforma
+### Ingeniería de Datos, Integración y Plataforma
 
-Responsables del desarrollo de los componentes de adquisición, transformación, calidad, almacenamiento e infraestructura que soportan el flujo ETL del proyecto.
+Responsables de garantizar que los datos producidos por el componente ETL puedan ser consumidos de forma consistente, segura y reproducible por los procesos analíticos.
 
 **Integrantes:**
 
 - **Viviana Gómez León**  
   **Data Engineer & Platform Developer**  
-  Responsable del desarrollo de conectores, integración con fuentes externas, procesos de extracción y transformación, persistencia en MongoDB, servicios de comunicación entre componentes y soporte de plataforma.  
+
+  Responsable de apoyar la integración entre MongoDB y el componente analítico, definición de mecanismos de acceso a datos, estructuración de consultas, servicios de comunicación entre componentes y ajustes de plataforma requeridos para soportar los procesos de analítica.  
   📧 [gomezlv@javeriana.edu.co](mailto:gomezlv@javeriana.edu.co)
 
 - **Marlon Jhoan Garcia Restrepo**  
   **Data Engineer & DevOps Engineer**  
-  Responsable del desarrollo y mantenimiento de pipelines ETL, calidad y almacenamiento de datos, automatización, configuración de ambientes, contenerización, integración continua, despliegue y soporte de la infraestructura técnica del proyecto.  
+
+  Responsable del soporte de infraestructura del componente analítico, configuración de ambientes, contenerización, automatización, integración continua, despliegue, disponibilidad de los servicios de datos y apoyo en la reproducibilidad de los procesos de análisis.  
   📧 [mjgarcia@javeriana.edu.co](mailto:mjgarcia@javeriana.edu.co)
 
 ---
 
 ### Coordinación de Dominio y Validación Científica
 
-Responsable de coordinar transversalmente la perspectiva temática y científica del proyecto, garantizando que las fuentes, consultas, criterios de selección, corpus y resultados analíticos mantengan pertinencia y coherencia con los objetivos del componente de biodiversidad.
-
-**Integrante:**
-
 - **Pabla Lozano Ramírez**  
-  **Biodiversity Domain Lead & Research Coordinator**  
+  **Biodiversity Domain Lead & Research Coordinator**
+  
+  Responsable de apoyar la definición y validación de categorías temáticas, revisar la pertinencia de las variables utilizadas en la vista minable, validar los resultados generados por los procesos de analítica y NLP, y contribuir a la interpretación científica de los patrones identificados en el dataset.
   📧 [pabla-lozano@javeriana.edu.co](mailto:pabla-lozano@javeriana.edu.co)
-
----
 
 ## Flujo General
 
 ```text
-Fuentes públicas y autorizadas
-             │
-             ▼
-       Adquisición de datos
-             │
-             ▼
-          Validación
-             │
-             ▼
-    Limpieza y normalización
-             │
-             ▼
-      Control de calidad
-             │
-             ▼
-           MongoDB
-             │
-             ▼
-    dragons-data-analytics
+Recuperación de datos
+   │
+   ▼
+Construcción del dataset
+   │
+   ▼
+Vista minable
+   │
+   ▼
+Analítica de datos
+   │
+   ├───────────────┐
+   ▼               ▼
+Estadística      NLP / IA
+   │               │
+   └───────┬───────┘
+           ▼
+Tablas y visualizaciones
+           │
+           ▼
+Evaluación de preguntas
+           │
+           ▼
+Validación e interpretación
 ```
 
 ---
@@ -129,31 +142,35 @@ Fuentes públicas y autorizadas
 
 * **Lenguaje de programación:** Python.
 * **Base de datos:** MongoDB.
-* **Integración:** APIs REST, RSS y servicios externos.
-* **Contenedores:** Docker.
+* **Análisis interactivo:** Jupyter / Google Colab.
 * **Control de versiones:** Git / GitHub.
+* **Contenedores:** Docker, cuando sea requerido.
 
 ---
 
 ## Estructura del Proyecto
 
 ```text
-dragons-data-etl/
+dragons-data-analytics/
 │
 ├── config/
-│   ├── sources/                  # Configuración de fuentes
-│   ├── queries/                  # Consultas y términos de búsqueda
-│   └── settings/                 # Parámetros generales
+│   ├── analytics/                # Parámetros de análisis
+│   └── settings/                 # Configuración general
 │
 ├── src/
-│   ├── collectors/               # Conectores y adquisición de datos
-│   ├── processing/               # Limpieza y transformación
-│   ├── quality/                  # Validaciones y calidad de datos
-│   ├── database/                 # Persistencia y acceso a MongoDB
-│   ├── pipelines/                # Flujo ETL
+│   ├── data/                     # Recuperación y preparación de datos
+│   ├── analytics/                # Análisis descriptivo y estadístico
+│   ├── nlp/                      # Procesamiento de lenguaje natural
+│   ├── models/                   # Modelos y evaluación
+│   ├── visualization/            # Tablas y gráficos
 │   └── common/                   # Utilidades compartidas
 │
-├── scripts/                      # Scripts de ejecución
+├── notebooks/                    # Análisis exploratorios
+├── outputs/
+│   ├── figures/                  # Gráficos
+│   ├── tables/                   # Resultados tabulares
+│   └── reports/                  # Resultados consolidados
+│
 ├── tests/                        # Pruebas
 ├── docs/                         # Documentación técnica
 ├── .env.example                  # Variables de entorno
@@ -162,37 +179,13 @@ dragons-data-etl/
 ├── LICENSE
 └── README.md
 ```
-
----
-
-## Relación con DRAGONS Data Analytics
-
-La arquitectura general entre ambos componentes es:
-
-```text
-Fuentes en línea
-      │
-      ▼
-dragons-data-etl
-      │
-      ▼
-    MongoDB
-      │
-      ▼
-dragons-data-analytics
-```
-
-`dragons-data-etl` es responsable de la adquisición, transformación, validación y almacenamiento.
-
-`dragons-data-analytics` consume estos datos para construir la vista minable y desarrollar los análisis posteriores.
-
 ---
 
 ## Licencia
 
 Este proyecto se distribuye bajo la **Apache License 2.0**.
 
-La licencia aplica al código fuente del repositorio. Los datos recolectados estarán sujetos a las condiciones de uso, licenciamiento y acceso definidas por cada fuente o proveedor.
+La licencia aplica al código fuente del repositorio. Los datos utilizados estarán sujetos a las condiciones de acceso, uso y licenciamiento definidas por sus fuentes originales.
 
 ---
 
